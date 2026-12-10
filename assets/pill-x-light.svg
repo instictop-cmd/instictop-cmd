@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="62" viewBox="0 0 95 62" role="img" aria-label="Link to X"><title>X</title><desc>Link to X</desc><style>
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.48}}
+.breathe{animation:breathe 5.6s ease-in-out infinite}
+@keyframes lamp{0%,86%,100%{opacity:1}90%,94%{opacity:.16}}
+.pip-lamp{animation:lamp 4.8s steps(1,end) infinite}
+@keyframes blink{0%,93%,100%{opacity:1}94.5%,96%{opacity:0}}
+.pip-eye{animation:blink 6.8s steps(1,end) infinite}
+@keyframes chest{0%,100%{opacity:1}50%{opacity:.42}}
+.pip-chest{animation:chest 3.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.38px)}}
+.pip-bob{animation:bob 3.2s ease-in-out -1.2s infinite}
+@keyframes travel{to{stroke-dashoffset:-112}}
+.travel{stroke-dasharray:12 100;animation:travel 5.5s linear -1.8s infinite}
+@keyframes tick{0%,100%{opacity:.22}50%{opacity:1}}
+.tick{animation:tick 2.6s ease-in-out infinite}
+.tick2{animation-delay:-.85s}
+.tick3{animation-delay:-1.7s}
+@keyframes caret{0%,55%{opacity:1}56%,100%{opacity:0}}
+.caret{animation:caret 1.4s steps(1,end) infinite}
+@keyframes convL{0%,20%{transform:translateX(-36px);opacity:1}44%,80%{transform:translateX(-12px);opacity:.5}100%{transform:translateX(-36px);opacity:1}}
+@keyframes convR{0%,20%{transform:translateX(-34px);opacity:1}44%,80%{transform:translateX(-8px);opacity:.5}100%{transform:translateX(-34px);opacity:1}}
+.conv-l{animation:convL 6s ease-in-out -2s infinite}
+.conv-r{animation:convR 6s ease-in-out -2s infinite}
+@keyframes stampin{0%,78%{opacity:1;transform:scale(1)}83%{opacity:0;transform:scale(1.18)}88%{opacity:1;transform:scale(.98)}92%,100%{opacity:1;transform:scale(1)}}
+.stamp-in{animation:stampin 12s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pinpulse{0%,100%{opacity:1}50%{opacity:.45}}
+.pin-pulse{animation:pinpulse 3.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.breathe,.pip-lamp,.pip-eye,.pip-chest,.pip-bob,.travel,.tick,.caret,.conv-l,.conv-r,.stamp-in,.pin-pulse{animation:none!important}}
+</style><defs><pattern id="grain" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r=".55" fill="#26221a" opacity=".045"/><circle cx="10.7" cy="12.1" r=".42" fill="#26221a" opacity=".03"/></pattern></defs><rect width="95" height="62" fill="#fffaf0"/><rect width="95" height="62" fill="url(#grain)"/><g transform="translate(5 5) rotate(1.4 42.5 26)"><rect x="0.5" y="0.5" width="84" height="51" fill="#fffaf0" stroke="#c9b891"/><path d="M35.96 31.40L34.10 31.40L30.77 26.45L26.72 20.60L28.58 20.60L31.73 25.28L35.96 31.40ZM31.68 26.60L30.98 25.29L34.25 20.60L35.96 20.60L31.68 26.60ZM30.79 25.35L31.48 26.66L28.19 31.40L26.48 31.40L30.79 25.35Z" fill="#26221a"/><path d="M49 33.4 L58 24.4 M54.5 24.4 L58 24.4 L58 27.9" fill="none" stroke="#a62b12" stroke-width="1.25" stroke-linecap="square"/></g></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="62" viewBox="0 0 148 62" role="img" aria-label="Link to LinkedIn"><title>LinkedIn</title><desc>Link to LinkedIn</desc><style>
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.48}}
+.breathe{animation:breathe 5.6s ease-in-out infinite}
+@keyframes lamp{0%,86%,100%{opacity:1}90%,94%{opacity:.16}}
+.pip-lamp{animation:lamp 4.8s steps(1,end) infinite}
+@keyframes blink{0%,93%,100%{opacity:1}94.5%,96%{opacity:0}}
+.pip-eye{animation:blink 6.8s steps(1,end) infinite}
+@keyframes chest{0%,100%{opacity:1}50%{opacity:.42}}
+.pip-chest{animation:chest 3.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.38px)}}
+.pip-bob{animation:bob 3.2s ease-in-out -1.2s infinite}
+@keyframes travel{to{stroke-dashoffset:-112}}
+.travel{stroke-dasharray:12 100;animation:travel 5.5s linear -1.8s infinite}
+@keyframes tick{0%,100%{opacity:.22}50%{opacity:1}}
+.tick{animation:tick 2.6s ease-in-out infinite}
+.tick2{animation-delay:-.85s}
+.tick3{animation-delay:-1.7s}
+@keyframes caret{0%,55%{opacity:1}56%,100%{opacity:0}}
+.caret{animation:caret 1.4s steps(1,end) infinite}
+@keyframes convL{0%,20%{transform:translateX(-36px);opacity:1}44%,80%{transform:translateX(-12px);opacity:.5}100%{transform:translateX(-36px);opacity:1}}
+@keyframes convR{0%,20%{transform:translateX(-34px);opacity:1}44%,80%{transform:translateX(-8px);opacity:.5}100%{transform:translateX(-34px);opacity:1}}
+.conv-l{animation:convL 6s ease-in-out -2s infinite}
+.conv-r{animation:convR 6s ease-in-out -2s infinite}
+@keyframes stampin{0%,78%{opacity:1;transform:scale(1)}83%{opacity:0;transform:scale(1.18)}88%{opacity:1;transform:scale(.98)}92%,100%{opacity:1;transform:scale(1)}}
+.stamp-in{animation:stampin 12s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pinpulse{0%,100%{opacity:1}50%{opacity:.45}}
+.pin-pulse{animation:pinpulse 3.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.breathe,.pip-lamp,.pip-eye,.pip-chest,.pip-bob,.travel,.tick,.caret,.conv-l,.conv-r,.stamp-in,.pin-pulse{animation:none!important}}
+</style><defs><pattern id="grain" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r=".55" fill="#efe8d8" opacity=".045"/><circle cx="10.7" cy="12.1" r=".42" fill="#efe8d8" opacity=".03"/></pattern></defs><rect width="148" height="62" fill="#232a23"/><rect width="148" height="62" fill="url(#grain)"/><g transform="translate(5 5) rotate(-1.1 69 26)"><rect x="0.5" y="0.5" width="137" height="51" fill="#232a23" stroke="#30362f"/><path d="M28.70 31.40L27.11 31.40L27.11 20.60L28.70 20.60L28.70 31.40ZM34.13 31.40L27.89 31.40L27.89 30.09L34.13 30.09L34.13 31.40Z M37.99 31.40L36.43 31.40L36.43 23.75L37.99 23.75L37.99 31.40ZM38.08 22.25L36.36 22.25L36.36 20.49L38.08 20.49L38.08 22.25Z M42.24 31.40L40.68 31.40L40.68 23.75L42.16 23.75L42.16 25.55L42.24 25.55L42.24 31.40ZM47.66 31.40L46.11 31.40L46.11 26.48Q46.11 25.68 45.71 25.29Q45.31 24.90 44.54 24.90L44.54 24.90Q43.86 24.90 43.34 25.20Q42.83 25.50 42.53 26.03Q42.24 26.55 42.24 27.27L42.24 27.27L42.05 25.45Q42.42 24.59 43.20 24.09Q43.98 23.60 45.02 23.60L45.02 23.60Q46.25 23.60 46.95 24.29Q47.66 24.98 47.66 26.12L47.66 26.12L47.66 31.40Z M51.83 31.40L50.27 31.40L50.27 20.41L51.83 20.41L51.83 31.40ZM57.23 31.40L55.23 31.40L51.47 27.42L55.11 23.75L57.08 23.75L52.94 27.77L53.02 27.06L57.23 31.40Z M62.26 31.55L62.26 31.55Q61.10 31.55 60.23 31.04Q59.35 30.53 58.85 29.63Q58.36 28.73 58.36 27.56L58.36 27.56Q58.36 26.38 58.85 25.48Q59.33 24.59 60.22 24.09Q61.10 23.60 62.24 23.60L62.24 23.60Q63.35 23.60 64.17 24.07Q64.99 24.54 65.43 25.38Q65.88 26.22 65.88 27.38L65.88 27.38Q65.88 27.56 65.87 27.72Q65.86 27.88 65.83 28.04L65.83 28.04L59.41 28.04L59.41 26.87L64.73 26.87L64.34 27.34Q64.34 26.10 63.79 25.46Q63.23 24.81 62.24 24.81L62.24 24.81Q61.18 24.81 60.56 25.54Q59.93 26.27 59.93 27.56L59.93 27.56Q59.93 28.86 60.56 29.60Q61.18 30.33 62.29 30.33L62.29 30.33Q62.96 30.33 63.46 30.06Q63.95 29.78 64.19 29.24L64.19 29.24L65.66 29.24Q65.29 30.32 64.40 30.93Q63.50 31.55 62.26 31.55Z M74.97 31.40L73.48 31.40L73.48 29.64L73.63 29.69Q73.39 30.54 72.64 31.05Q71.89 31.55 70.84 31.55L70.84 31.55Q69.81 31.55 69.04 31.05Q68.26 30.56 67.84 29.67Q67.41 28.79 67.41 27.60L67.41 27.60Q67.41 26.40 67.84 25.50Q68.28 24.60 69.06 24.11Q69.84 23.61 70.89 23.61L70.89 23.61Q71.98 23.61 72.70 24.13Q73.41 24.65 73.63 25.58L73.63 25.58L73.42 25.61L73.42 20.60L74.97 20.60L74.97 31.40ZM71.23 30.24L71.23 30.24Q72.27 30.24 72.87 29.53Q73.47 28.82 73.47 27.56L73.47 27.56Q73.47 26.33 72.86 25.62Q72.25 24.90 71.22 24.90L71.22 24.90Q70.20 24.90 69.61 25.62Q69.01 26.33 69.01 27.60L69.01 27.60Q69.01 28.85 69.61 29.55Q70.20 30.24 71.23 30.24Z M79.27 31.40L77.67 31.40L77.67 20.60L79.27 20.60L79.27 31.40Z M83.53 31.40L81.97 31.40L81.97 23.75L83.45 23.75L83.45 25.55L83.53 25.55L83.53 31.40ZM88.94 31.40L87.40 31.40L87.40 26.48Q87.40 25.68 87.00 25.29Q86.61 24.90 85.83 24.90L85.83 24.90Q85.15 24.90 84.63 25.20Q84.11 25.50 83.82 26.03Q83.53 26.55 83.53 27.27L83.53 27.27L83.33 25.45Q83.71 24.59 84.49 24.09Q85.27 23.60 86.31 23.60L86.31 23.60Q87.53 23.60 88.24 24.29Q88.94 24.98 88.94 26.12L88.94 26.12L88.94 31.40Z" fill="#efe8d8"/><path d="M102 33.4 L111 24.4 M107.5 24.4 L111 24.4 L111 27.9" fill="none" stroke="#e86a41" stroke-width="1.25" stroke-linecap="square"/></g></svg>

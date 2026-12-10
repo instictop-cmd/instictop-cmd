@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="56" viewBox="0 0 125 56" role="img" aria-label="Link to GitHub"><title>GitHub</title><desc>Link to GitHub</desc><style>
+:root{
+--paper:#e6d9ba;--mat:#f4ecd4;--tag:#fffaf0;--ink:#26221a;--muted:#5d5544;
+--faint:#6f6450;--accent:#a62b12;--hairline:#c9b891;
+--hairline-soft:#dccfab;--card:#0b100c;--card-line:#3a4a3e;
+--card-text:#8fc7a8;
+}
+@media (prefers-color-scheme:dark){
+:root{
+--paper:#101211;--mat:#171b17;--tag:#232a23;--ink:#efe8d8;--muted:#b3a991;
+--faint:#a2987f;--accent:#e86a41;--hairline:#30362f;
+--hairline-soft:#232823;--card:#070a08;--card-line:#33463a;
+--card-text:#8fc7a8;
+}
+}
+
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.48}}
+.breathe{animation:breathe 5.6s ease-in-out infinite}
+@keyframes lamp{0%,86%,100%{opacity:1}90%,94%{opacity:.16}}
+.pip-lamp{animation:lamp 4.8s steps(1,end) infinite}
+@keyframes blink{0%,93%,100%{opacity:1}94.5%,96%{opacity:0}}
+.pip-eye{animation:blink 6.8s steps(1,end) infinite}
+@keyframes chest{0%,100%{opacity:1}50%{opacity:.42}}
+.pip-chest{animation:chest 3.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.38px)}}
+.pip-bob{animation:bob 3.2s ease-in-out -1.2s infinite}
+@keyframes travel{to{stroke-dashoffset:-112}}
+.travel{stroke-dasharray:12 100;animation:travel 5.5s linear -1.8s infinite}
+@keyframes tick{0%,100%{opacity:.22}50%{opacity:1}}
+.tick{animation:tick 2.6s ease-in-out infinite}
+.tick2{animation-delay:-.85s}
+.tick3{animation-delay:-1.7s}
+@keyframes caret{0%,55%{opacity:1}56%,100%{opacity:0}}
+.caret{animation:caret 1.4s steps(1,end) infinite}
+@keyframes convL{0%,20%{transform:translateX(-36px);opacity:1}44%,80%{transform:translateX(-12px);opacity:.5}100%{transform:translateX(-36px);opacity:1}}
+@keyframes convR{0%,20%{transform:translateX(-34px);opacity:1}44%,80%{transform:translateX(-8px);opacity:.5}100%{transform:translateX(-34px);opacity:1}}
+.conv-l{animation:convL 6s ease-in-out -2s infinite}
+.conv-r{animation:convR 6s ease-in-out -2s infinite}
+@keyframes stampin{0%,78%{opacity:1;transform:scale(1)}83%{opacity:0;transform:scale(1.18)}88%{opacity:1;transform:scale(.98)}92%,100%{opacity:1;transform:scale(1)}}
+.stamp-in{animation:stampin 12s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pinpulse{0%,100%{opacity:1}50%{opacity:.45}}
+.pin-pulse{animation:pinpulse 3.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.breathe,.pip-lamp,.pip-eye,.pip-chest,.pip-bob,.travel,.tick,.caret,.conv-l,.conv-r,.stamp-in,.pin-pulse{animation:none!important}}
+</style><defs><pattern id="grain" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r=".55" fill="var(--ink)" opacity=".045"/><circle cx="10.7" cy="12.1" r=".42" fill="var(--ink)" opacity=".03"/></pattern></defs><rect width="125" height="56" fill="var(--tag)"/><rect width="125" height="56" fill="url(#grain)"/><g transform="translate(5 5) rotate(-1.6 57.5 23)"><rect x="0.5" y="0.5" width="114" height="45" fill="var(--tag)" stroke="var(--hairline)"/><path d="M26.13 28.55L26.13 28.55Q24.44 28.55 23.21 27.87Q21.98 27.18 21.31 25.95Q20.64 24.72 20.64 23.06L20.64 23.06Q20.64 21.41 21.31 20.14Q21.98 18.88 23.16 18.16Q24.35 17.45 25.89 17.45L25.89 17.45Q27.13 17.45 28.12 17.91Q29.12 18.36 29.76 19.17Q30.39 19.98 30.52 21.05L30.52 21.05L28.92 21.05Q28.77 20.02 27.96 19.41Q27.16 18.80 25.94 18.80L25.94 18.80Q24.83 18.80 24.00 19.32Q23.18 19.85 22.72 20.79Q22.27 21.74 22.27 23.03L22.27 23.03Q22.27 24.34 22.73 25.27Q23.20 26.21 24.09 26.71Q24.98 27.21 26.24 27.21L26.24 27.21Q27.14 27.21 27.83 26.96Q28.52 26.70 29.03 26.21L29.03 26.21L30.57 26.79Q29.73 27.66 28.64 28.11Q27.55 28.55 26.13 28.55ZM30.57 26.79L28.98 26.79L28.98 23.48L29.45 23.95L26.23 23.95L26.23 22.63L30.57 22.63L30.57 26.79Z M34.62 28.40L33.05 28.40L33.05 20.75L34.62 20.75L34.62 28.40ZM34.70 19.25L32.98 19.25L32.98 17.49L34.70 17.49L34.70 19.25Z M40.56 28.55L40.56 28.55Q39.23 28.55 38.60 27.93Q37.98 27.30 37.98 26.09L37.98 26.09L37.98 18.99L39.52 18.41L39.52 26.10Q39.52 26.70 39.84 26.99Q40.16 27.27 40.86 27.27L40.86 27.27Q41.13 27.27 41.34 27.23Q41.55 27.18 41.70 27.13L41.70 27.13L41.70 28.38Q41.54 28.46 41.23 28.50Q40.94 28.55 40.56 28.55ZM41.70 21.99L36.45 21.99L36.45 20.75L41.70 20.75L41.70 21.99Z M45.29 28.40L43.70 28.40L43.70 17.60L45.29 17.60L45.29 28.40ZM52.45 28.40L50.86 28.40L50.86 17.60L52.45 17.60L52.45 28.40ZM44.48 23.43L44.48 22.11L51.56 22.11L51.56 23.43L44.48 23.43Z M57.64 28.55L57.64 28.55Q56.88 28.55 56.29 28.23Q55.71 27.90 55.38 27.33Q55.06 26.76 55.06 26.03L55.06 26.03L55.06 20.75L56.62 20.75L56.62 25.67Q56.62 26.46 57.01 26.85Q57.40 27.24 58.12 27.24L58.12 27.24Q58.77 27.24 59.27 26.95Q59.77 26.64 60.06 26.11Q60.36 25.58 60.36 24.88L60.36 24.88L60.55 26.70Q60.18 27.54 59.40 28.05Q58.63 28.55 57.64 28.55ZM61.90 28.40L60.42 28.40L60.42 26.60L60.36 26.60L60.36 20.75L61.90 20.75L61.90 28.40Z M68.67 28.54L68.67 28.54Q67.59 28.54 66.87 28.02Q66.15 27.50 65.93 26.57L65.93 26.57L66.08 26.54L66.08 28.40L64.59 28.40L64.59 17.60L66.15 17.60L66.15 22.50L65.98 22.46Q66.24 21.59 66.98 21.09Q67.73 20.60 68.78 20.60L68.78 20.60Q69.81 20.60 70.57 21.09Q71.33 21.59 71.74 22.47Q72.15 23.36 72.15 24.54L72.15 24.54Q72.15 25.74 71.72 26.64Q71.28 27.54 70.50 28.04Q69.72 28.54 68.67 28.54ZM68.34 27.24L68.34 27.24Q69.36 27.24 69.96 26.52Q70.56 25.80 70.56 24.54L70.56 24.54Q70.56 23.30 69.96 22.60Q69.36 21.90 68.33 21.90L68.33 21.90Q67.31 21.90 66.70 22.62Q66.09 23.33 66.09 24.59L66.09 24.59Q66.09 25.82 66.70 26.53Q67.31 27.24 68.34 27.24Z" fill="var(--ink)"/><path d="M85 30.4 L94 21.4 M90.5 21.4 L94 21.4 L94 24.9" fill="none" stroke="var(--accent)" stroke-width="1.25" stroke-linecap="square"/></g></svg>

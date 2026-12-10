@@ -1,0 +1,46 @@
+export default {
+  name: "Shubham Agrawal",
+  handle: "instictop-cmd",
+  location: "India",
+  year: 2026,
+  tagline:
+    "builds documents that forgive wifi loss — and one small machine that learns.",
+  meta: "LOCAL-FIRST · CRDT · AGENTIC AI · BASEMENT LAB, INDIA",
+  now: "Currently building Bench in the basement lab — a quest-based pixel lab where beginners learn AI by doing. Pip supervises; approval is measured in antenna blinks.",
+  nowLabel: "BENCH-SEPIA.VERCEL.APP",
+  closing: "Still building.",
+  links: {
+    github: "https://github.com/instictop-cmd",
+    x: "https://x.com/Shubham____2",
+    linkedin: "https://www.linkedin.com/in/shubhammmagrawall/",
+    bench: "https://bench-sepia.vercel.app",
+  },
+  works: [
+    {
+      exhibit: "EXHIBIT A",
+      name: "Bench",
+      repo: "INSTICTOP-CMD / BENCH",
+      desc: "A pixel lab where complete beginners learn AI by doing — led by Pip, a small machine with an antenna and strong opinions.",
+      status: "LIVE",
+      stack: "TYPESCRIPT · AI",
+      href: "https://github.com/instictop-cmd/Bench",
+      alt: "Exhibit A, Bench — a pixel lab where complete beginners learn AI by doing, led by Pip. Diagram: a terminal window with a blinking prompt, ASCII Pip facing a slime, and quest ticks. Live on GitHub.",
+    },
+    {
+      exhibit: "EXHIBIT B",
+      name: "DocFix",
+      repo: "INSTICTOP-CMD / DOCFIX",
+      desc: "A collaborative document engine on Yjs CRDTs. Two cursors go in, one converged document comes out — even when the network gives up halfway.",
+      status: "SOURCE",
+      stack: "TYPESCRIPT · YJS",
+      href: "https://github.com/instictop-cmd/DocFix",
+      alt: "Exhibit B, DocFix — a collaborative document engine on Yjs CRDTs where cursors converge even offline. Diagram: a document with two animated cursors meeting at one caret. Source on GitHub.",
+    },
+  ],
+  pills: [
+    { label: "GitHub", alt: "GitHub profile", href: "https://github.com/instictop-cmd", rot: -1.6 },
+    { label: "X", alt: "X (Twitter) profile", href: "https://x.com/Shubham____2", rot: 1.4 },
+    { label: "LinkedIn", alt: "LinkedIn profile", href: "https://www.linkedin.com/in/shubhammmagrawall/", rot: -1.1 },
+    { label: "Bench", alt: "Bench live site", href: "https://bench-sepia.vercel.app", rot: 1.8 },
+  ],
+};

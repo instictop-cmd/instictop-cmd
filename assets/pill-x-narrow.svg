@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="56" viewBox="0 0 83 56" role="img" aria-label="Link to X"><title>X</title><desc>Link to X</desc><style>
+:root{
+--paper:#e6d9ba;--mat:#f4ecd4;--tag:#fffaf0;--ink:#26221a;--muted:#5d5544;
+--faint:#6f6450;--accent:#a62b12;--hairline:#c9b891;
+--hairline-soft:#dccfab;--card:#0b100c;--card-line:#3a4a3e;
+--card-text:#8fc7a8;
+}
+@media (prefers-color-scheme:dark){
+:root{
+--paper:#101211;--mat:#171b17;--tag:#232a23;--ink:#efe8d8;--muted:#b3a991;
+--faint:#a2987f;--accent:#e86a41;--hairline:#30362f;
+--hairline-soft:#232823;--card:#070a08;--card-line:#33463a;
+--card-text:#8fc7a8;
+}
+}
+
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.48}}
+.breathe{animation:breathe 5.6s ease-in-out infinite}
+@keyframes lamp{0%,86%,100%{opacity:1}90%,94%{opacity:.16}}
+.pip-lamp{animation:lamp 4.8s steps(1,end) infinite}
+@keyframes blink{0%,93%,100%{opacity:1}94.5%,96%{opacity:0}}
+.pip-eye{animation:blink 6.8s steps(1,end) infinite}
+@keyframes chest{0%,100%{opacity:1}50%{opacity:.42}}
+.pip-chest{animation:chest 3.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-0.38px)}}
+.pip-bob{animation:bob 3.2s ease-in-out -1.2s infinite}
+@keyframes travel{to{stroke-dashoffset:-112}}
+.travel{stroke-dasharray:12 100;animation:travel 5.5s linear -1.8s infinite}
+@keyframes tick{0%,100%{opacity:.22}50%{opacity:1}}
+.tick{animation:tick 2.6s ease-in-out infinite}
+.tick2{animation-delay:-.85s}
+.tick3{animation-delay:-1.7s}
+@keyframes caret{0%,55%{opacity:1}56%,100%{opacity:0}}
+.caret{animation:caret 1.4s steps(1,end) infinite}
+@keyframes convL{0%,20%{transform:translateX(-36px);opacity:1}44%,80%{transform:translateX(-12px);opacity:.5}100%{transform:translateX(-36px);opacity:1}}
+@keyframes convR{0%,20%{transform:translateX(-34px);opacity:1}44%,80%{transform:translateX(-8px);opacity:.5}100%{transform:translateX(-34px);opacity:1}}
+.conv-l{animation:convL 6s ease-in-out -2s infinite}
+.conv-r{animation:convR 6s ease-in-out -2s infinite}
+@keyframes stampin{0%,78%{opacity:1;transform:scale(1)}83%{opacity:0;transform:scale(1.18)}88%{opacity:1;transform:scale(.98)}92%,100%{opacity:1;transform:scale(1)}}
+.stamp-in{animation:stampin 12s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pinpulse{0%,100%{opacity:1}50%{opacity:.45}}
+.pin-pulse{animation:pinpulse 3.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.breathe,.pip-lamp,.pip-eye,.pip-chest,.pip-bob,.travel,.tick,.caret,.conv-l,.conv-r,.stamp-in,.pin-pulse{animation:none!important}}
+</style><defs><pattern id="grain" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r=".55" fill="var(--ink)" opacity=".045"/><circle cx="10.7" cy="12.1" r=".42" fill="var(--ink)" opacity=".03"/></pattern></defs><rect width="83" height="56" fill="var(--tag)"/><rect width="83" height="56" fill="url(#grain)"/><g transform="translate(5 5) rotate(1.4 36.5 23)"><rect x="0.5" y="0.5" width="72" height="45" fill="var(--tag)" stroke="var(--hairline)"/><path d="M29.96 28.40L28.10 28.40L24.77 23.45L20.72 17.60L22.58 17.60L25.73 22.28L29.96 28.40ZM25.68 23.60L24.98 22.29L28.25 17.60L29.96 17.60L25.68 23.60ZM24.79 22.35L25.48 23.66L22.19 28.40L20.48 28.40L24.79 22.35Z" fill="var(--ink)"/><path d="M43 30.4 L52 21.4 M48.5 21.4 L52 21.4 L52 24.9" fill="none" stroke="var(--accent)" stroke-width="1.25" stroke-linecap="square"/></g></svg>
