@@ -1,26 +1,29 @@
-# Shubham Agrawal
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/cover-narrow.svg">
+  <img src="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/cover.svg" alt="Shubham Agrawal · The Unfinished Grimoire. A worn black spellbook with crimson embers and an Asta illustration in the margin." width="100%">
+</picture>
+</p>
 
-First-year B.Tech AI student at SRM University-AP. I like figuring out how AI works and turning ideas into things people can actually use.
+I’m a first-year B.Tech AI student at SRM University-AP. I like building things people can use without me standing next to them explaining the demo.
 
-```text
-                                      /|
-                               __..--' |
-   .------.             __..--'       /|
-   |  ?   |     . . .  /________..--'/ |
-   |      |                    /    / /
-   '------'                   /__.-' /
-                                  | /
-                                  |/
+Right now I’m digging into how agents choose tools, what they remember, and when they should stop and ask for help.
 
-   a question             out into the world
-```
+**On my desk:** OpenCode · Hermes<br>
+**Also:** Co-founder of [Tolti Labs](https://club.tolti.studio/), where students build useful things with AI.
 
-### What I'm curious about
+<img src="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/divider.svg" alt="" width="100%">
 
-Agentic AI, especially what happens behind the chat box. How does an agent decide which tool to use? What should it remember? When should it stop and ask?
+## Selected builds
 
-### What I'm building with
+<p>
+<a href="https://github.com/instictop-cmd/Bench"><img src="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/bench.svg" alt="Bench: Wake Pip, try a prompt, and catch the model in a confident mistake." width="100%"></a>
+<a href="https://github.com/instictop-cmd/DocFix"><img src="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/docfix.svg" alt="DocFix: Write together and keep editing when the Wi-Fi drops." width="100%"></a>
+<a href="https://github.com/instictop-cmd/PriorityPulse"><img src="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/prioritypulse.svg" alt="PriorityPulse: Sort assignments into urgent, this week, or later." width="100%"></a>
+</p>
 
-I use **OpenCode**, **Claude Code**, and **Hermes** to try ideas in code. My favorite projects are the ones that can get past the demo and into somebody's hands.
+### Find me elsewhere
 
-I'm also a co-founder of [Tolti Labs](https://club.tolti.studio/), a student-led lab at SRM AP where people build useful things with AI.
+[LinkedIn](https://www.linkedin.com/in/shubhammmagrawall/) · [X](https://x.com/Shubham____2)
+
+<sub>Original Asta fan art inspired by Black Clover. The whale is a small, unofficial DeepSeek-inspired charm.</sub>
