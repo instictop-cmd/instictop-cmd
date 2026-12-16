@@ -16,11 +16,9 @@ Right now I’m digging into how agents choose tools, what they remember, and wh
 
 ## Selected builds
 
-<p>
-<a href="https://github.com/instictop-cmd/Bench"><img src="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/bench.svg" alt="Bench: Wake Pip, try a prompt, and catch the model in a confident mistake." width="100%"></a>
-<a href="https://github.com/instictop-cmd/DocFix"><img src="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/docfix.svg" alt="DocFix: Write together and keep editing when the Wi-Fi drops." width="100%"></a>
-<a href="https://github.com/instictop-cmd/PriorityPulse"><img src="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/prioritypulse.svg" alt="PriorityPulse: Sort assignments into urgent, this week, or later." width="100%"></a>
-</p>
+- [**Bench**](https://github.com/instictop-cmd/Bench): Learn AI through hands-on experiments.
+- [**TakeFork**](https://github.com/instictop-cmd/takefork): Turn one screen recording into a clean demo and a bug clip.
+- [**Findingfold**](https://github.com/instictop-cmd/findingfold): Collaborate on research privately and publish citable snapshots.
 
 ### Find me elsewhere
 

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 151" width="640" height="151" role="img" aria-labelledby="title">
+<title id="title">TakeFork: One recording. Two cuts: the clean demo and the bug.</title>
+<defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#261a25"/><stop offset="1" stop-color="#17121b"/></linearGradient></defs>
+<path d="M10 2H613L638 27V141Q638 149 630 149H10Q2 149 2 141V10Q2 2 10 2Z" fill="url(#paper)" stroke="#79545d" stroke-width="2"/>
+<path d="M613 2V27H638" fill="#58383d" stroke="#79545d" stroke-width="2"/>
+<path d="M109 16V135" stroke="#79545d" stroke-opacity=".75"/>
+<path d="M13 18v115" stroke="#f49c98" stroke-width="3" opacity=".8"/>
+<circle cx="61" cy="82" r="30" fill="#f49c98" fill-opacity=".07" stroke="#f49c98" stroke-opacity=".36"/>
+<path d="M1 8h46v36H1zM2 8l8-7h37l-8 7M8 17h32M20 23l12 7-12 7z" transform="translate(42 64) scale(.8)" fill="none" stroke="#f49c98" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+<text x="62" y="131" text-anchor="middle" fill="#f49c98" font-family="monospace" font-size="17">02</text>
+<text x="134" y="30" fill="#f49c98" font-family="monospace" letter-spacing="2" font-size="18">SCREEN-RECORDING TOOL</text>
+<text x="132" y="71" fill="#f9e9d4" font-family="Georgia,serif" font-weight="bold" font-size="42">TakeFork</text>
+<text x="134" y="105" fill="#ead7cf" font-family="Arial,sans-serif" font-size="25">One recording. Two cuts:</text>
+<text x="134" y="133" fill="#ead7cf" font-family="Arial,sans-serif" font-size="25">the clean demo and the bug.</text>
+<path d="M573 65h26m-9-9 9 9-9 9" stroke="#f49c98" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+</svg>

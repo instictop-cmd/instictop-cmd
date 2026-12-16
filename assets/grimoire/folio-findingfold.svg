@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 151" width="640" height="151" role="img" aria-labelledby="title">
+<title id="title">Findingfold: Work on research in private. Publish a snapshot others can cite.</title>
+<defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#261a25"/><stop offset="1" stop-color="#17121b"/></linearGradient></defs>
+<path d="M10 2H613L638 27V141Q638 149 630 149H10Q2 149 2 141V10Q2 2 10 2Z" fill="url(#paper)" stroke="#79545d" stroke-width="2"/>
+<path d="M613 2V27H638" fill="#58383d" stroke="#79545d" stroke-width="2"/>
+<path d="M109 16V135" stroke="#79545d" stroke-opacity=".75"/>
+<path d="M13 18v115" stroke="#b7d3bb" stroke-width="3" opacity=".8"/>
+<circle cx="61" cy="82" r="30" fill="#b7d3bb" fill-opacity=".07" stroke="#b7d3bb" stroke-opacity=".36"/>
+<path d="M24 12C18 6 10 5 1 6v32c9-1 17 0 23 7 6-7 14-8 23-7V6c-9-1-17 0-23 6zM24 12v33M8 15l9 2M31 17l9-2M8 23l9 2M31 25l9-2" transform="translate(42 64) scale(.8)" fill="none" stroke="#b7d3bb" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+<text x="62" y="131" text-anchor="middle" fill="#b7d3bb" font-family="monospace" font-size="17">03</text>
+<text x="134" y="30" fill="#b7d3bb" font-family="monospace" letter-spacing="2" font-size="18">RESEARCH WORKSPACE</text>
+<text x="132" y="71" fill="#f9e9d4" font-family="Georgia,serif" font-weight="bold" font-size="42">Findingfold</text>
+<text x="134" y="105" fill="#ead7cf" font-family="Arial,sans-serif" font-size="25">Work on research in private.</text>
+<text x="134" y="133" fill="#ead7cf" font-family="Arial,sans-serif" font-size="25">Publish a snapshot others can cite.</text>
+<path d="M573 65h26m-9-9 9 9-9 9" stroke="#b7d3bb" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+</svg>
