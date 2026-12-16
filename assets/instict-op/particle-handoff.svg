@@ -12,7 +12,7 @@
 @media (prefers-reduced-motion: reduce){.drift,.signal,.arrival{animation:none}}
 </style>
 <rect width="960" height="411" fill="#0b0b0d"/>
-<rect x="15" y="15" width="930" height="381" fill="none" stroke="#313132"/>
+<path d="M15 411V15H945V411" fill="none" stroke="#313132"/>
 <g font-family="DejaVu Sans, sans-serif" letter-spacing="2">
 <text x="42" y="55" fill="#efede8" font-size="16">INSTICT OP</text>
 <text x="917" y="55" text-anchor="end" fill="#c2c0ba" font-size="12">AI / AGENTS / AUTOMATION</text>

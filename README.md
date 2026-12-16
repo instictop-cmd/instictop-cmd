@@ -1,23 +1,9 @@
-![Instict OP: a white particle sculpture with a red handoff point](assets/instict-op/particle-handoff.svg)
-
-# Shubham Agrawal
-
-First-year B.Tech AI at SRM University-AP · Co-founder, Tolti Labs
-
-I build AI tools and automations for everyday work. I’m curious about what agents can do on their own and when they should ask.
-
-**On my desk:** OpenCode · Hermes
-
-## Selected work
-
-- [**Bench**](https://github.com/instictop-cmd/Bench): Learn AI by trying it.
-- [**TakeFork**](https://github.com/instictop-cmd/takefork): One recording. A clean demo and a bug clip.
-- [**Findingfold**](https://github.com/instictop-cmd/findingfold): Private research, with snapshots others can cite.
-
-## Currently building
-
-- **Lab operations:** An internal workspace for coordinating projects and day-to-day work at Tolti Labs.
-
-### Elsewhere
-
-[LinkedIn](https://www.linkedin.com/in/shubhammmagrawall/) · [X](https://x.com/Shubham____2) · [Instagram](https://www.instagram.com/shubhammmagrawall/)
+<p>
+<img width="100%" src="assets/instict-op/particle-handoff.svg" alt="Instict OP: white particle sculpture with a red handoff point."><br>
+<picture><source media="(max-width: 600px)" srcset="assets/instict-op/profile-intro-compact.svg"><img width="100%" src="assets/instict-op/profile-intro.svg" alt="Shubham Agrawal. First-year B.Tech AI at SRM University-AP. Co-founder, Tolti Labs. I build AI tools and automations for everyday work. I’m curious about what agents can do on their own and when they should ask. On my desk: OpenCode · Hermes. Selected work."></picture><br>
+<a href="https://github.com/instictop-cmd/Bench"><picture><source media="(max-width: 600px)" srcset="assets/instict-op/work-bench-compact.svg"><img width="100%" src="assets/instict-op/work-bench.svg" alt="Bench: Learn AI by trying it."></picture></a><br>
+<a href="https://github.com/instictop-cmd/takefork"><picture><source media="(max-width: 600px)" srcset="assets/instict-op/work-takefork-compact.svg"><img width="100%" src="assets/instict-op/work-takefork.svg" alt="TakeFork: One recording. A clean demo and a bug clip."></picture></a><br>
+<a href="https://github.com/instictop-cmd/findingfold"><picture><source media="(max-width: 600px)" srcset="assets/instict-op/work-findingfold-compact.svg"><img width="100%" src="assets/instict-op/work-findingfold.svg" alt="Findingfold: Private research, with snapshots others can cite."></picture></a><br>
+<picture><source media="(max-width: 600px)" srcset="assets/instict-op/current-and-elsewhere-compact.svg"><img width="100%" src="assets/instict-op/current-and-elsewhere.svg" alt="Currently building: Lab operations. Coordinate day-to-day work at Tolti Labs. Elsewhere:"></picture><br>
+<a href="https://www.linkedin.com/in/shubhammmagrawall/"><picture><source media="(max-width: 600px)" srcset="assets/instict-op/social-linkedin-compact.svg"><img width="33.3333%" src="assets/instict-op/social-linkedin.svg" alt="LinkedIn"></picture></a><a href="https://x.com/Shubham____2"><picture><source media="(max-width: 600px)" srcset="assets/instict-op/social-x-compact.svg"><img width="33.3333%" src="assets/instict-op/social-x.svg" alt="X"></picture></a><a href="https://www.instagram.com/shubhammmagrawall/"><picture><source media="(max-width: 600px)" srcset="assets/instict-op/social-instagram-compact.svg"><img width="33.3333%" src="assets/instict-op/social-instagram.svg" alt="Instagram"></picture></a>
+</p>
