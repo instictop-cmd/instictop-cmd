@@ -1,27 +1,23 @@
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/cover-narrow.svg">
-  <img src="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/cover.svg" alt="Shubham Agrawal · The Unfinished Grimoire. A worn black spellbook with crimson embers and an Asta illustration in the margin." width="100%">
-</picture>
-</p>
+![Instict OP: a white particle sculpture with a red handoff point](assets/instict-op/particle-handoff.svg)
 
-I’m a first-year B.Tech AI student at SRM University-AP. I like building things people can use without me standing next to them explaining the demo.
+# Shubham Agrawal
 
-Right now I’m digging into how agents choose tools, what they remember, and when they should stop and ask for help.
+First-year B.Tech AI at SRM University-AP · Co-founder, Tolti Labs
 
-**On my desk:** OpenCode · Hermes<br>
-**Also:** Co-founder of [Tolti Labs](https://club.tolti.studio/), where students build useful things with AI.
+I build AI tools and automations for everyday work. I’m curious about what agents can do on their own and when they should ask.
 
-<img src="https://raw.githubusercontent.com/instictop-cmd/instictop-cmd/main/assets/grimoire/divider.svg" alt="" width="100%">
+**On my desk:** OpenCode · Hermes
 
-## Selected builds
+## Selected work
 
-- [**Bench**](https://github.com/instictop-cmd/Bench): Learn AI through hands-on experiments.
-- [**TakeFork**](https://github.com/instictop-cmd/takefork): Turn one screen recording into a clean demo and a bug clip.
-- [**Findingfold**](https://github.com/instictop-cmd/findingfold): Collaborate on research privately and publish citable snapshots.
+- [**Bench**](https://github.com/instictop-cmd/Bench): Learn AI by trying it.
+- [**TakeFork**](https://github.com/instictop-cmd/takefork): One recording. A clean demo and a bug clip.
+- [**Findingfold**](https://github.com/instictop-cmd/findingfold): Private research, with snapshots others can cite.
 
-### Find me elsewhere
+## Currently building
 
-[LinkedIn](https://www.linkedin.com/in/shubhammmagrawall/) · [X](https://x.com/Shubham____2)
+- **Lab operations:** An internal workspace for coordinating projects and day-to-day work at Tolti Labs.
 
-<sub>Original Asta fan art inspired by Black Clover. The whale is a small, unofficial DeepSeek-inspired charm.</sub>
+### Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/shubhammmagrawall/) · [X](https://x.com/Shubham____2) · [Instagram](https://www.instagram.com/shubhammmagrawall/)
