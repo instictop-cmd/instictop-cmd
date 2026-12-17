@@ -11,7 +11,7 @@ export default {
   closing: "Still building.",
   links: {
     github: "https://github.com/instictop-cmd",
-    x: "https://x.com/Shubham____2",
+    x: "https://x.com/insticttop",
     linkedin: "https://www.linkedin.com/in/shubhammmagrawall/",
     bench: "https://bench-sepia.vercel.app",
   },
@@ -39,7 +39,7 @@ export default {
   ],
   pills: [
     { label: "GitHub", alt: "GitHub profile", href: "https://github.com/instictop-cmd", rot: -1.6 },
-    { label: "X", alt: "X (Twitter) profile", href: "https://x.com/Shubham____2", rot: 1.4 },
+    { label: "X", alt: "X (Twitter) profile", href: "https://x.com/insticttop", rot: 1.4 },
     { label: "LinkedIn", alt: "LinkedIn profile", href: "https://www.linkedin.com/in/shubhammmagrawall/", rot: -1.1 },
     { label: "Bench", alt: "Bench live site", href: "https://bench-sepia.vercel.app", rot: 1.8 },
   ],
